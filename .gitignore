@@ -1,0 +1,52 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Google Cloud credentials
+salvador-google-credential-key.json
+*-credential-key.json
+
+# Secrets & credentials
+backend/.env
+*.csv
+client_secret_*.json
+config.js
+project-claude-bot.json
+
+# Python
+backend/venv/
+backend/__pycache__/
+*.pyc
+
+# Claude
+.claude/
+
+# Duplicate / backup directories
+thinking-space (1)/
+original-yelp-3d-discovery-app/
+
+# Dotfiles (catch-all)
+.env*
+!.gitignore
+.vercel
